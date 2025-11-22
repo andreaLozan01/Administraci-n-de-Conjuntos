@@ -1,0 +1,72 @@
+/* Fondo oscuro */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Contenedor de la ventana */
+.modal-content {
+  width: 95%;
+  max-width: 800px;
+  max-height: 90vh;
+  background: #f9fafb;
+  border-radius: 18px;
+  box-shadow: 0 22px 40px rgba(15, 23, 42, 0.45);
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #111827;
+}
+
+/* Botón cerrar */
+.modal-close {
+  border: none;
+  background: #e5e7eb;
+  border-radius: 999px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: #374151;
+}
+
+.modal-close:hover {
+  background: #d1d5db;
+}
+
+/* Cuerpo del modal */
+.modal-body {
+  overflow-y: auto;
+  padding-top: 4px;
+}
+
+/* Para que dentro el CRUD no se vea aplastado */
+.modal-body .torres-form {
+  background: #eef2ff;
+}
+
+.modal-body .torres-list-card {
+  margin-top: 12px;
+}
